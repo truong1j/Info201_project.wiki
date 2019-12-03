@@ -97,7 +97,12 @@ While working on this project, our group has stumbled upon a myriad of obstacles
 
 **Madeline:**
 
-This project has provided a multitude of personal and collaborative challenges. While learning a new programming technique, it was a well-received challenge to also work with my teammates to produce a well designed product. This project definitely pushed me to think in a critical sense about real issues facing our world today and how to accurately display the analysis of those issue. In the future, I hope to continue to think creatively and work collaboratively to wrangle environmental issues and beyond. 
+This project has provided a multitude of personal and collaborative challenges. While learning a new programming technique, it was a well-received challenge to also work with my teammates to produce a well designed product. This project definitely pushed me to think in a critical sense about real issues facing our world today and how to accurately display the analysis of those issue. In the future, I hope to continue to think creatively and work collaboratively to wrangle environmental issues and beyond.
+
+**Jenna:**
+
+Over the course of the project I learned how to better collaborate with others while coding. The majority of this class I worked alone on the homework, however, working on this project helped me realize how beneficial it is to work with others, especially when debugging. In the future I think I would choose a more specific, potentially more historic case with clearer data. This is because at first it was fairly hard to find datasets, then we kind of settled on the datasets that we found which were a little challenging to work with. I feel as if the project prepared me greatly in the ways of coder and thinker by having me think to create the question and format of our report and code to create accessible visualizations. I think we also did not do a great job of organizing our directories and files within github and utilizing github to its full potential so many things became fairly messy as we progressed through the project. 
+ 
 ### Appendix 3: Use of Envisioning Cards
 We approached our project with the following Envisioning Cards in mind: 
 
