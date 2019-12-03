@@ -93,6 +93,10 @@ Carbon Dioxide Emissions | How much carbon dioxide resulted from the use of the 
 ### Appendix 2: Reflections
 In this appendix each team member should write a personal reflection on the project [> 150 words]. Topics might include: What you learned, what you found satisfying/frustrating, what you would do differently in the future, how the project positioned you develop your identity for coder, thinker, and innovator, and so forth.
 
+**Daniel:**
+
+While working on this project, our group has stumbled upon a myriad of obstacles. Personally, I learned how to collaborate in a team environment but also how to delegate and maintain responsibility for my own tasks. Each member was responsible for one data visualization and during the creation of my own, I attempted to go out of my comfort zone and create a fully functional interactive map. It was definitely frustrating merging our code and attempting to debug certain functions in our server file. I think the project helped orient myself as an innovator because I was constantly thinking of new ways to excite the team and bring new ideas to the table to help develop more creative solutions.
+
 ### Appendix 3: Use of Envisioning Cards
 We approached our project with the following Envisioning Cards in mind: 
 
@@ -102,4 +106,3 @@ Political Realities | In terms of political realities, there could be issues in 
 Environmental Sustainability | Our project is about environmental sustainability because relying on fossil fuels is not sustainable. In terms of environmental sustainability, switching to renewables is one of the most impactful ways to slow climate change. 
 Long-Term Health and Well-Being | Our project relates to long-term health and well-being because of all of the negative health and quality of life issues associated with climate change. 
 Diverse Geographies | We acknowledge that our dataset incorporates information on diverse geographies by separating data by state (therefore separating their geographies on that level), however it could be separated by a smaller scale like county and provide even more accountability for diverse geographies within states. For instance, Washington state has one of the most diverse topographies in America, which could greatly impact energy production source.
-
