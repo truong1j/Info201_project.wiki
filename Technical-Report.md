@@ -49,6 +49,11 @@ Our second data set outlines the energy production of the United States (by stat
 ### 4.0 Information Visualization
 For the Carbon Dioxide Emissions plot on the first page, we utilized a stacked area chart. This is valuable because it shows how each non-renewable energy source contributes to the overall carbon dioxide emissions of energy production. This visualization is valuable to the question because it shows why the question is relevant today. The gist is energy is a major contributor to greenhouse gases in the form of carbon dioxide and thus must be addressed, namely by switching to renewables.
 
+For the current energy production by state, it was best to use an interactive map of the United States in order to display the current total energy output. We thought this was ideal because it provided a simple visual aid, while simultaneously providing pertinent numeric information.
+ 
+For the potential energy production, it was best to include a bar chart. We utilized this chart to compare the different sources of energy based on their potential output. A bar chart is a good tool to use for comparison, and the state selection menu made it easy to see which states have room for improvement in the various kinds of renewable energy production. 
+
+
 
 
 What is required:
@@ -58,7 +63,16 @@ You describe your approach for visualizing the data sets. This section should be
 You describe how your Shiny application is built. You describe its major components and how they work. Key questions to answer: (1) We loaded our data in comma separated values files. (2) Some major libraries that we utilized were tidyr, plotly, ggplot2, htmltools, leaflet, dplyr, and data.table. (3) How did you organize your code (directories and code files)? (4) No questions were answered utilizing statistical analysis or machine learning. 
 
 ### 6.0 Conclusion
-You should summarize: (1) The strengths and weaknesses of the project; (2) The main lessons that you learned; and (3) The future work that you or someone else might pursue.
+With large scale projects, comes difficulty organizing everyone’s information (especially in our GitHub repo). Thus, our group struggles slightly with organizing our code and making sure everything worked well together. But we worked through this challenge as a team. Subsequently, our collaborative skills recall shown through as we crossed the finish line together. 
+ 
+Overall, we learned that even with our minimal knowledge we can make an impact on real world problems via critically thinking and teamwork. Environmental issues are one the forefront of our world concerns, thus it is important to approach these issues and be able to think of a solution to a problem. There is so much room for improvement when it comes to our energy production and our analysis showed that. Though it is contrastive to recognize our progress, there is always room for improvement. Lawmakers should realize where those improvements are best implemented. 
+ 
+As a group, we learned that we are capable of teamwork and critical thinking. We are confident moving forward with other personal or academic related projects. As we come to the end of this project, allow us to introduce ourselves:
+Jenna: Environmental studies, Spokane, Corgis 
+Vicky: Informatics, China, golden retrievers 
+Madeline: Linguistics, Kalamazoo, cats
+Daniel: Design, Mercer Island, seahorses 
+
 
 ### Acknowledgements 
 We would like to acknowledge Andrey, our TA, for helping us along the way.
