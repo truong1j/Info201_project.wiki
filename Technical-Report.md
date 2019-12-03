@@ -49,7 +49,9 @@ Our second data set outlines the energy production of the United States (by stat
 ### 4.0 Information Visualization
 For the Carbon Dioxide Emissions plot on the first page, we utilized a stacked area chart. This is valuable because it shows how each non-renewable energy source contributes to the overall carbon dioxide emissions of energy production. This visualization is valuable to the question because it shows why the question is relevant today. The gist is energy is a major contributor to greenhouse gases in the form of carbon dioxide and thus must be addressed, namely by switching to renewables.
 
+Because much of our data was organized by state, we decided heat maps would be a beneficial way to visualize the data due to the accessibility of maps to a general audience. If we wanted to compare Washington state to other states in terms of energy production, we would find that using a heat map would be beneficial because it would utilize a color comparison. 
 
+We also decided to make a histogram to show the 
 
 What is required:
 You describe your approach for visualizing the data sets. This section should be quite closely linked to your research questions. You describe the specific choices you’ve made for visualizing the data
@@ -95,6 +97,9 @@ In this appendix each team member should write a personal reflection on the proj
 
 While working on this project, our group has stumbled upon a myriad of obstacles. Personally, I learned how to collaborate in a team environment but also how to delegate and maintain responsibility for my own tasks. Each member was responsible for one data visualization and during the creation of my own, I attempted to go out of my comfort zone and create a fully functional interactive map. It was definitely frustrating merging our code and attempting to debug certain functions in our server file. I think the project helped orient myself as an innovator because I was constantly thinking of new ways to excite the team and bring new ideas to the table to help develop more creative solutions.
 
+**Madeline:**
+
+This project has provided a multitude of personal and collaborative challenges. While learning a new programming technique, it was a well-received challenge to also work with my teammates to produce a well designed product. This project definitely pushed me to think in a critical sense about real issues facing our world today and how to accurately display the analysis of those issue. In the future, I hope to continue to think creatively and work collaboratively to wrangle environmental issues and beyond. 
 ### Appendix 3: Use of Envisioning Cards
 We approached our project with the following Envisioning Cards in mind: 
 
