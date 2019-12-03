@@ -78,8 +78,11 @@ Overall, we learned that even with our minimal knowledge we can make an impact o
 As a group, we learned that we are capable of teamwork and critical thinking. We are confident moving forward with other personal or academic related projects. As we come to the end of this project, allow us to introduce ourselves:
 
 Jenna: Environmental studies, Spokane, Corgis 
+
 Vicky: Informatics, China, golden retrievers 
+
 Madeline: Linguistics, Kalamazoo, cats
+
 Daniel: Design, Mercer Island, seahorses 
 
 
