@@ -76,6 +76,7 @@ With large scale projects, there comes difficulty organizing everyone’s inform
 Overall, we learned that even with our minimal knowledge we can make an impact on real world problems via critically thinking and teamwork. Environmental issues are one the forefront of our world concerns, thus it is important to approach these issues and be able to think of a solution to a problem. There is so much room for improvement when it comes to our energy production and our analysis showed that. Though it is contrastive to recognize our progress, there is always room for improvement. For an example, we could have provided more statistical analysis by calculating the max and mean energy production for each state. Lawmakers should realize where those improvements are best implemented. 
  
 As a group, we learned that we are capable of teamwork and critical thinking. We are confident moving forward with other personal or academic related projects. As we come to the end of this project, allow us to introduce ourselves:
+
 Jenna: Environmental studies, Spokane, Corgis 
 Vicky: Informatics, China, golden retrievers 
 Madeline: Linguistics, Kalamazoo, cats
